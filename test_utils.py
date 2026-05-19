@@ -24,3 +24,5 @@ def test_truncate():
     assert truncate("hello world", 5) == "hello"
     assert truncate("hi", 10) == "hi"
     assert truncate("", 5) == ""
+    assert truncate("hello world", 8, ellipsis=True) == "hello..."
+    assert truncate("hi", 10, ellipsis=True) == "hi"
