@@ -13,5 +13,9 @@ def word_count(s):
     return len(s.split())
 
 
-def truncate(s, max_len):
+def truncate(s, max_len, ellipsis=False):
+    if len(s) <= max_len:
+        return s
+    if ellipsis:
+        return s[:max_len - 3] + "..."
     return s[:max_len]
